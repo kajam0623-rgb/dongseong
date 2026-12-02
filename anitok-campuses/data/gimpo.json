@@ -297,22 +297,27 @@
         },
         {
           "local": "work-06.webp",
+          "full": "work-06-full.webp",
           "caption": "애니톡 상황표현 연구작"
         },
         {
           "local": "work-07.webp",
+          "full": "work-07-full.webp",
           "caption": "애니톡 이미지보드 연구작"
         },
         {
           "local": "work-08.webp",
+          "full": "work-08-full.webp",
           "caption": "애니톡 칸만화 연구작"
         },
         {
           "local": "work-09.webp",
+          "full": "work-09-full.webp",
           "caption": "고등예비반 수업작"
         },
         {
           "local": "work-10.webp",
+          "full": "work-10-full.webp",
           "caption": "CG반 수업작"
         }
       ]
